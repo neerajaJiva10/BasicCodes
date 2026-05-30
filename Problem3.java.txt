@@ -1,0 +1,15 @@
+Read a single word from input and print it back.
+Code:
+public class demo {
+
+	    public static void main(String[] args)
+	    {
+	    	Scanner n = new Scanner(System.in);
+	        String a = n.nextLine();
+	        System.out.println(a);
+	       
+	    }
+	    }
+Output:
+Ayishu
+Ayishu
